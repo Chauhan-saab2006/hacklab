@@ -8,6 +8,8 @@ passwd
 sshd
 Now check your IP:
 
+  ip route | grep default
+
 ip a
 Look for something like:
 
